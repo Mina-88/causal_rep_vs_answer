@@ -1,0 +1,11 @@
+# RunPod with CUDA-enabled PyTorch preinstalled.
+numpy==1.26.4
+pandas==3.0.6
+pyarrow==26.0.1
+transformers==5.24.1
+accelerate==1.16.0
+tokenizers==0.23.3
+huggingface-hub==2.4.0
+scikit-learn==1.7.1
+joblib==1.2.0
+matplotlib==3.10.9
